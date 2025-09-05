@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raising Awareness for Climate Change</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+    }
+    header {
+      background: linear-gradient(to right, #2c3e50, #3498db);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-top: 0;
+    }
+    .actions ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #f1c40f;
+      text-decoration: none;
+    }
+    .image-section img {
+      width: 100%;
+      max-width: 800px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+    .pledge {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .pledge button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .pledge button:hover {
+      background: #219150;
+    }
+    canvas {
+      display: block;
+      margin: 30px auto;
+      max-width: 600px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Raising Awareness for Climate Change</h1>
+    <p>Together, we can make a difference for our planet.</p>
+  </header>
+
+  <section class="image-section">
+    <h2>Our Planet is Changing</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Earth_from_Space.jpg/640px-Earth_from_Space.jpg" alt="Earth from space">
+  </section>
+
+  <section>
+    <h2>Why Climate Change Matters</h2>
+    <p>Climate change is one of the most urgent challenges of our time. Rising global temperatures, melting ice caps, and extreme weather events threaten ecosystems, human health, and future generations.</p>
+  </section>
+
+  <section class="actions">
+    <h2>What Can We Do?</h2>
+    <ul>
+      <li>Reduce, reuse, and recycle to cut down waste.</li>
+      <li>Use renewable energy sources like solar and wind.</li>
+      <li>Plant trees and protect natural habitats.</li>
+      <li>Use public transport, cycle, or walk instead of driving.</li>
+      <li>Spread awareness and educate others about climate change.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Impact Statistics</h2>
+    <canvas id="climateChart"></canvas>
+  </section>
+
+  <section class="pledge">
+    <h2>Take Action Today</h2>
+    <p>Every small step counts. By making eco-friendly choices and encouraging others to do the same, we can create a positive impact on our planet.</p>
+    <button onclick="alert('Thank you for pledging to fight climate change! 🌍')">Take the Pledge</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Climate Awareness Project | <a href="#">Learn More</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const ctx = document.getElementById('climateChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['Transportation', 'Industry', 'Agriculture', 'Electricity', 'Buildings'],
+        datasets: [{
+          label: 'Global CO₂ Emissions by Sector (%)',
+          data: [25, 21, 18, 31, 5],
+          backgroundColor: '#3498db'
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: true, position: 'top' }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
